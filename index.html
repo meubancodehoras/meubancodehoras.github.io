@@ -1,4 +1,4 @@
-<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=referrer content=no-referrer><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' blob: 'sha256-BlSnuOomKeXj3uh0eo4WFCVxWL5LU4vdmcuhVvcLBWQ=' 'sha256-LesD7rDlTi8KqyjfnGOw0fi9NyV0kJlipwuTEFACx+c='; worker-src blob:; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src https://reajkexrhwknecumbndp.supabase.co; frame-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meu Banco de Horas</title>
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=referrer content=no-referrer><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' blob: 'sha256-sWIxwjo6NqzwzQL0otIQY4widPxwo8F4hLrah4rksX4=' 'sha256-LesD7rDlTi8KqyjfnGOw0fi9NyV0kJlipwuTEFACx+c='; worker-src blob:; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src https://reajkexrhwknecumbndp.supabase.co; frame-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meu Banco de Horas</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f6fa;color:#18243b;font:14px system-ui}main,header>div{max-width:1190px;margin:auto;padding:0 24px}header,section,article,dialog{background:white;border:1px solid #e2e6ee}header>div,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header>div{height:72px;font-size:19px;font-weight:720;letter-spacing:-.6px}svg{width:19px;height:19px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}header svg,article svg{width:38px;height:38px;padding:8px;background:#5844da;color:white;border-radius:11px}button,input,textarea,select{font:inherit;border:1px solid #dce0eb;background:white;color:inherit;padding:10px 14px;border-radius:9px}button,select{cursor:pointer;font-weight:550}button:hover{background:#eef0fd}button svg{margin-right:6px}.primary{background:#5844da;color:white;border-color:transparent}.primary:hover{background:#4434b5}.push{margin-left:auto}h1,h2,p{margin:0}h1{font-size:30px;letter-spacing:-1px}h2{font-size:18px;letter-spacing:-.4px}p,small,summary{color:#627087;font-size:13px;line-height:1.6}p{margin-top:5px}.top{margin:32px 0 22px}.tag{background:#eeeaff;color:#5941c3;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:600}section,article,dialog{border-radius:16px;box-shadow:0 2px 4px #24315a05}section{overflow:hidden;margin-bottom:18px}.pad,article,dialog{padding:21px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}article{font-weight:600}article svg{background:var(--bg);color:var(--c)}strong{display:block;font-size:34px;letter-spacing:-1px;margin:9px 0 2px}table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:15px 12px;border-block:1px solid #edf0f5}td:first-child,th:first-child{padding-left:22px}th{background:#f8f9fc;color:#606b80;font-size:12px}td{font-weight:520}td button{border:none;padding:5px;color:#758096}.bad,.good,.blue{padding:4px 7px;border-radius:6px;font-weight:600}.bad{color:#bc3041;background:#ffebef}.good{color:#007757;background:#dff8ef}.blue{color:#3458bf;background:#eaf0ff}summary{cursor:pointer}dialog{width:min(560px,95%);color:inherit}dialog::backdrop{background:#101b3866}label{display:grid;gap:7px;margin:12px 0;font-weight:550}textarea{width:100%;height:150px}form>.row:last-child{justify-content:flex-end;margin-top:18px}#notice{color:#b43536}#review{max-height:150px;overflow:auto;white-space:pre-wrap}footer{padding-bottom:35px}#filters button{border:none;background:transparent;color:#657188;padding:8px 12px}#filters{background:#f1f3f8;border-radius:10px;padding:4px}#filters .active{background:white;color:#503bc7;box-shadow:0 1px 4px #14214519}
 @media(max-width:760px){main,header>div{padding:0 12px}.grid{grid-template-columns:1fr;gap:8px}article{padding:13px}article strong{float:right;font-size:23px;margin:0}article .row{float:left}article p{clear:both}.top .push,#filters{margin-left:0}.pad{padding:14px}header button{font-size:13px}}
@@ -10,7 +10,7 @@ body{min-height:100vh;background:radial-gradient(ellipse at 80% 5%,#ece9ff,trans
 </style>
 <section id=gate><small>ÁREA PESSOAL</small><h1 id=gateTitle>Entrar no Meu Banco de Horas</h1><p id=guide>Consulte sua jornada e seus saldos por empresa.</p>
 <form id=auth><label>E-mail<input type=email id=mail autocomplete=email required></label><label id=secretLabel hidden>Senha<input type=password id=secret autocomplete=current-password minlength=8></label><button class=primary id=go>Entrar</button></form>
-<p style="font-size:12px">Cadastro em teste, restrito aos e-mails autorizados pelo Supabase. Ao importar, os registros e observações ficam na sua conta. O PDF é lido no navegador.</p><button class=link id=toggle>Criar conta</button><button class=link id=forgot hidden>Esqueci a senha</button><p id=feedback role=status></p></section>
+<p style="font-size:12px">Acesso em teste para e-mails autorizados. O limite de 2 envios por hora é compartilhado por todos os usuários. Ao importar, os registros e observações ficam na sua conta. O PDF é lido no navegador.</p><button class=link id=toggle>Criar conta</button><button class=link id=forgot hidden>Esqueci a senha</button><p id=feedback role=status></p></section>
 <div id=privateArea hidden><div id=workspace><b>Empresa</b><select id=companies aria-label="Empresa ativa"></select><button id=addCo>＋ Empresa</button><button id=rename>Renomear</button><span id=sync role=status></span><button id=retry hidden>Tentar salvar</button><span class=push id=who></span></div>
 <section id=setup><h1>Cadastre sua empresa</h1><p>Somente você vê seus registros. Cada empresa tem jornada e saldo próprios.</p><form id=first><label>Nome da empresa<input required maxlength=90 id=firstName placeholder="Nome da empresa"></label><button class=primary>Cadastrar empresa</button></form></section><div id=board hidden>
 <div class="row top"><div><h1>Resumo do período</h1><p id=period></p></div><span id=demo class=tag>Demonstração</span><button class=push data-act="edit">＋ Adicionar dia</button><button class=primary data-act="openImport"><i data-i="up"></i>Importar espelho</button></div>
@@ -278,6 +278,16 @@ let client,user,company,companiesList=[],lastSaved='',dirty=false,busy=false,mod
 if(window.self!==window.top){document.body.replaceChildren();throw Error('Abra o portal diretamente.')}const password=opts.password&&!location.hostname.endsWith('.github.io')
 const table=()=>client.from('banco_empresas')
 const msg=t=>$('feedback').textContent=t
+let retryUntil=Number(sessionStorage.getItem('bh-retry'))||0,requesting=false
+function cooldown(){
+const seconds=Math.max(0,Math.ceil((retryUntil-Date.now())/1000))
+$('go').disabled=requesting||seconds>0||!opts.url||!opts.key
+$('toggle').disabled=requesting
+if(seconds>0)$('go').textContent='Nova tentativa em '+seconds+' s'
+else if($('go').textContent.startsWith('Nova tentativa em '))$('go').textContent=mode==='register'?'Criar conta e enviar link':'Enviar link de acesso'
+}
+function delayRetry(){retryUntil=Date.now()+60000;sessionStorage.setItem('bh-retry',String(retryUntil));cooldown()}
+setInterval(()=>{if(!user&&retryUntil)cooldown()},1000)
 function modeTo(m){
 mode=m;msg('');$('secret').value=''
 $('mail').disabled=['code','reset'].includes(m)
@@ -289,11 +299,11 @@ $('gateTitle').textContent=({login:'Entrar no Meu Banco de Horas',register:'Cria
 $('guide').textContent=m==='code'?'Clique em “Sign in” no e-mail para entrar diretamente. Se for seu primeiro acesso, confirme o cadastro pelo link recebido. Confira também a pasta de spam. E-mail: '+$('mail').value:m==='reset'?'Escolha uma senha de pelo menos oito caracteres.':password?'Seus registros são privados e separados por empresa.':'Acesse sua jornada e seus saldos por empresa com um link enviado por e-mail.'
 $('go').textContent=({login:password?'Entrar':'Enviar link de acesso',register:password?'Criar conta':'Criar conta e enviar link',code:'Entrar',forgot:'Enviar link',reset:'Salvar senha'})[m]
 $('toggle').hidden=m==='reset';$('toggle').textContent=m==='login'?'Criar conta':'Voltar para entrar'
-$('forgot').hidden=!password||m!=='login'}
+$('forgot').hidden=!password||m!=='login';cooldown()}
 $('toggle').onclick=()=>modeTo(mode==='login'?'register':'login')
 $('forgot').onclick=()=>modeTo('forgot')
 $('auth').onsubmit=async e=>{
-e.preventDefault();if(!client||mode==='code')return
+e.preventDefault();if(!client||mode==='code'||requesting||Date.now()<retryUntil)return;requesting=true;cooldown()
 const email=$('mail').value.trim(),pass=$('secret').value,redirectTo=location.origin+location.pathname
 $('go').disabled=true;msg('Aguarde…')
 try{
@@ -305,10 +315,10 @@ else if(mode==='register')result=await client.auth.signUp({email,password:pass,o
 else result=await client.auth.signInWithPassword({email,password:pass})
 if(result.error)throw result.error
 if(mode==='forgot'||(password&&mode==='register'&&!result.data.session)){modeTo('login');msg('Confira o link enviado por e-mail.');return}
-if(!password){modeTo('code');return}
+if(!password){delayRetry();modeTo('code');return}
 touch();await start()
-}catch(err){msg('Não foi possível concluir. Confira os dados, aguarde alguns minutos e tente novamente.')}
-finally{$('go').disabled=false}}
+}catch(err){if(err.status===429||err.code==='over_email_send_rate_limit'||err.code==='over_request_rate_limit'){delayRetry();msg(err.code==='over_email_send_rate_limit'?'Limite de e-mails atingido. Nesta fase, o portal inteiro pode enviar apenas 2 e-mails por hora. Confira a caixa de entrada e o spam. Se já usou o link, aguarde a renovação da cota, que pode levar até uma hora.':'Muitas solicitações. Aguarde ao menos um minuto. Se o limite de 2 e-mails por hora do portal foi atingido, a liberação pode levar até uma hora.')}else msg('Não foi possível enviar o link. Verifique a conexão e se seu e-mail está autorizado para o teste.')}
+finally{requesting=false;cooldown()}}
 function sync(t,w=false){$('sync').textContent=t;$('sync').classList.toggle('warn',w)}
 function snapshot(){return JSON.stringify({config,cutoff,closedThrough,periods,data:serialize(rows)})}
 function saveCloud(){
