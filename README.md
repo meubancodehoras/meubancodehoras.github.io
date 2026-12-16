@@ -6,12 +6,18 @@ O Meu Banco de Horas ajuda você a conferir seu espelho de ponto. Ele mostra em 
 
 **O portal está em teste.** O acesso é exclusivo pelo Google. Use dados fictícios nesta fase. Os cálculos são estimativas para conferência pessoal. Para confirmar pagamentos ou descontos, consulte o espelho oficial e as regras da empresa.
 
+## Registro sem PDF
+
+- **Registrar ponto** usa a hora local do aparelho no momento da confirmação. Confira a empresa ativa. São permitidas até seis marcações em ordem crescente no mesmo dia. Dias com uma, duas, três ou cinco batidas ficam em revisão, fora dos totais. Se necessário, use o lápis para ajustar o tipo do dia e o intervalo de almoço.
+- **Criar período** abre uma tabela com até 366 dias. Digite 0730 ou 07:30 e avance com Tab ou Enter. As alterações válidas são salvas ao sair de cada célula. Confira a indicação de salvamento na nuvem antes de fechar a página. Para continuar depois, selecione a guia e clique em **Preencher tabela**.
+- Dias vazios não geram débitos. Férias e atestados têm saldo zero. Evite informações médicas nas observações. Se registrar hoje antes de criar o período, a guia avulsa sem nome será incorporada ao intervalo que incluir essa data.
+
 ## Como começar
 
 1. Clique em **Entrar com Google** e selecione sua conta. O cadastro acontece no primeiro acesso.
 2. Se já usava o portal, escolha o mesmo e-mail para acessar seus registros. O portal usa o perfil básico e o e-mail, sem acesso a mensagens do Gmail ou ao Google Drive.
 3. Cadastre a empresa. Em **Jornada**, defina a entrada, a saída e a duração do almoço. Você pode almoçar em horários diferentes a cada dia.
-4. Clique em **Importar espelho**. Confira as datas, dê um nome à guia se quiser e revise as marcações antes de salvar. Também é possível adicionar dias manualmente.
+4. Escolha **Registrar ponto**, **Criar período** ou **Importar espelho**. Você também pode adicionar um dia isolado.
 5. Selecione a guia do período e use **Atenção** para encontrar pendências. Clique no lápis para corrigir horários, identificar feriados ou registrar uma observação.
 6. Aguarde **Salvo na nuvem**. Para guardar uma cópia, use **Exportar CSV** na guia desejada.
 
@@ -32,7 +38,7 @@ Dos 60 minutos após a saída prevista, 30 cobriram o atraso e 30 ficaram de cr�
 
 ## Períodos e fechamento semestral
 
-Cada importação cria uma guia. Uma empresa não pode ter dois períodos sobrepostos. **Resumo geral** mostra o semestre atual e o histórico dos demais semestres. Em **Configurar fechamento**, escolha o dia de corte de junho e dezembro. Para ciclos do dia 16 ao dia 15, escolha 15.
+A importação cria uma guia ou preenche datas livres dentro de uma guia existente. Se alguma data já tiver um lançamento, a importação inteira será interrompida para revisão. Uma empresa não pode ter dois períodos sobrepostos. **Resumo geral** mostra o semestre atual e o histórico dos demais semestres. Em **Configurar fechamento**, escolha o dia de corte de junho e dezembro. Para ciclos do dia 16 ao dia 15, escolha 15.
 
 O semestre seguinte começa em zero. O histórico mostra o saldo anterior e uma estimativa das horas positivas a receber, sem verificar se a empresa já pagou. Preserve as guias antigas. Excluir um período também retira seus registros do histórico.
 

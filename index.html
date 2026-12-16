@@ -1,8 +1,22 @@
-<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=referrer content=no-referrer><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' blob: 'sha256-JiEl1OIiulv0hN8BjGzwbL4m6+o180Y5pE0CUhzYMQY=' 'sha256-LesD7rDlTi8KqyjfnGOw0fi9NyV0kJlipwuTEFACx+c='; worker-src blob:; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src https://reajkexrhwknecumbndp.supabase.co; frame-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meu Banco de Horas</title>
+<!doctype html><html lang="pt-BR"><meta charset=utf-8><meta name=referrer content=no-referrer><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self' blob: 'sha256-jYYS47Qj66yIbo6ol36wGSSAKLjLh+ywK0OwMsQe8OI=' 'sha256-LesD7rDlTi8KqyjfnGOw0fi9NyV0kJlipwuTEFACx+c='; worker-src blob:; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src https://reajkexrhwknecumbndp.supabase.co; frame-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meu Banco de Horas</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f6fa;color:#18243b;font:14px system-ui}main,header>div{max-width:1190px;margin:auto;padding:0 24px}header,section,article,dialog{background:white;border:1px solid #e2e6ee}header>div,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header>div{height:72px;font-size:19px;font-weight:720;letter-spacing:-.6px}svg{width:19px;height:19px;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}header svg,article svg{width:38px;height:38px;padding:8px;background:#5844da;color:white;border-radius:11px}button,input,textarea,select{font:inherit;border:1px solid #dce0eb;background:white;color:inherit;padding:10px 14px;border-radius:9px}button,select{cursor:pointer;font-weight:550}button:hover{background:#eef0fd}button svg{margin-right:6px}.primary{background:#5844da;color:white;border-color:transparent}.primary:hover{background:#4434b5}.push{margin-left:auto}h1,h2,p{margin:0}h1{font-size:30px;letter-spacing:-1px}h2{font-size:18px;letter-spacing:-.4px}p,small,summary{color:#627087;font-size:13px;line-height:1.6}p{margin-top:5px}.top{margin:32px 0 22px}.tag{background:#eeeaff;color:#5941c3;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:600}section,article,dialog{border-radius:16px;box-shadow:0 2px 4px #24315a05}section{overflow:hidden;margin-bottom:18px}.pad,article,dialog{padding:21px}.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:22px}article{font-weight:600}article svg{background:var(--bg);color:var(--c)}strong{display:block;font-size:34px;letter-spacing:-1px;margin:9px 0 2px}table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:15px 12px;border-block:1px solid #edf0f5}td:first-child,th:first-child{padding-left:22px}th{background:#f8f9fc;color:#606b80;font-size:12px}td{font-weight:520}td button{border:none;padding:5px;color:#758096}.bad,.good,.blue{padding:4px 7px;border-radius:6px;font-weight:600}.bad{color:#bc3041;background:#ffebef}.good{color:#007757;background:#dff8ef}.blue{color:#3458bf;background:#eaf0ff}summary{cursor:pointer}dialog{width:min(560px,95%);color:inherit}dialog::backdrop{background:#101b3866}label{display:grid;gap:7px;margin:12px 0;font-weight:550}textarea{width:100%;height:150px}form>.row:last-child{justify-content:flex-end;margin-top:18px}#notice{color:#b43536}#review{max-height:150px;overflow:auto;white-space:pre-wrap}footer{padding-bottom:35px}#filters button{border:none;background:transparent;color:#657188;padding:8px 12px}#filters{background:#f1f3f8;border-radius:10px;padding:4px}#filters .active{background:white;color:#503bc7;box-shadow:0 1px 4px #14214519}
 @media(max-width:760px){main,header>div{padding:0 12px}.grid{grid-template-columns:1fr;gap:8px}article{padding:13px}article strong{float:right;font-size:23px;margin:0}article .row{float:left}article p{clear:both}.top .push,#filters{margin-left:0}.pad{padding:14px}header button{font-size:13px}}
-[hidden]{display:none!important}.marks{display:grid;grid-template-columns: minmax(105px,1fr) minmax(130px,2fr);gap:5px 12px}.marks label{margin:2px 0;font-size:12px}.marks input{width:100%;min-width:0}.notes{white-space:normal;overflow-wrap:anywhere;font-size:12px;color:#576585;background:#fafaff;padding:8px 22px}td{padding:7px 9px}th{padding:9px}.notes{padding-block:5px}td small{display:inline-block;margin-top:6px}dialog{max-height:94vh}#hint{margin:12px 0}#tabs{position:relative;display:flex;overflow:auto;background:#f0f2f8;gap:5px;padding:8px 10px 0;border-bottom:1px solid #e1e5ef}#tabs button{flex:none;white-space:nowrap;background:transparent;border:none;border-bottom:3px solid transparent;border-radius:9px 9px 0 0;color:#56627c;padding:12px 18px}#tabs button:hover{background:#fafaff}#tabs button[aria-pressed=true]{background:white;color:#533bd4;border-color:#5844da}#tabs small{display:block;font-size:11px}.tabbar{display:flex;align-items:center;background:#f0f2f8;flex-wrap:wrap}#tabs{flex:1 1 240px;min-width:0}#drop{color:#b63745;margin:8px 12px 8px auto;border-color:#efc6cc}#drop:disabled{opacity:.5}.dates{display:flex;flex-wrap:wrap;gap:10px}.dates label{flex:1;min-width:135px}.dates input{min-width:0;width:100%}@media(min-width:761px) and (max-width:1040px){.grid{grid-template-columns:repeat(2,1fr)}}td,th{padding-inline:6px}td:first-child,th:first-child{padding-left:13px}article:last-child strong{color:var(--c)}#history{padding:15px 21px;background:#fafaff;border-top:1px solid #ececf5}#history h2{font-size:15px}.semesterLine{padding:10px 0;border-bottom:1px solid #ececf5}.semesterLine .push{margin-right:15px}</style>
+[hidden]{display:none!important}.marks{display:grid;grid-template-columns: minmax(105px,1fr) minmax(130px,2fr);gap:5px 12px}.marks label{margin:2px 0;font-size:12px}.marks input{width:100%;min-width:0}.notes{white-space:normal;overflow-wrap:anywhere;font-size:12px;color:#576585;background:#fafaff;padding:8px 22px}td{padding:7px 9px}th{padding:9px}.notes{padding-block:5px}td small{display:inline-block;margin-top:6px}dialog{max-height:94vh}#hint{margin:12px 0}#tabs{position:relative;display:flex;overflow:auto;background:#f0f2f8;gap:5px;padding:8px 10px 0;border-bottom:1px solid #e1e5ef}#tabs button{flex:none;white-space:nowrap;background:transparent;border:none;border-bottom:3px solid transparent;border-radius:9px 9px 0 0;color:#56627c;padding:12px 18px}#tabs button:hover{background:#fafaff}#tabs button[aria-pressed=true]{background:white;color:#533bd4;border-color:#5844da}#tabs small{display:block;font-size:11px}.tabbar{display:flex;align-items:center;background:#f0f2f8;flex-wrap:wrap}#tabs{flex:1 1 240px;min-width:0}#drop{color:#b63745;margin:8px 12px 8px auto;border-color:#efc6cc}#drop:disabled{opacity:.5}.dates{display:flex;flex-wrap:wrap;gap:10px}.dates label{flex:1;min-width:135px}.dates input{min-width:0;width:100%}@media(min-width:761px) and (max-width:1040px){.grid{grid-template-columns:repeat(2,1fr)}}td,th{padding-inline:6px}td:first-child,th:first-child{padding-left:13px}article:last-child strong{color:var(--c)}#history{padding:15px 21px;background:#fafaff;border-top:1px solid #ececf5}#history h2{font-size:15px}.semesterLine{padding:10px 0;border-bottom:1px solid #ececf5}.semesterLine .push{margin-right:15px}dialog:has(#sheet){width:min(1130px,97vw);max-width:97vw;padding:20px}
+.sheetWrap{overflow:auto;max-height:52vh;margin-top:14px;border:1px solid #dde3f0;border-radius:10px}
+#sheet :is(input,select){font:inherit;padding:7px;margin:0;border:1px solid #dde3f0;border-radius:6px;width:100%}
+#sheet input[inputmode]{width:64px;text-align:center;font-variant-numeric:tabular-nums}
+#sheet input:not([inputmode]){min-width:135px}
+#sheet [aria-invalid]{outline:2px solid #ba2451}
+#sheet :focus{outline:2px solid #5844da}
+#sheet td{padding:4px}
+#sheet th{position:sticky;left:0;background:#f5f7fc;z-index:1}
+#sheet thead th{top:0;left:auto;z-index:2}
+#sheet tbody tr:focus-within{background:#eeecff}
+.punch{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.punch div{background:#f4f5fc;border-radius:8px;padding:12px}
+.punch b{display:block;font-size:20px}
+</style>
 <header><div><i data-i="clock"></i> Meu Banco de Horas<div id=sessionBar hidden><span id=clockBox title="Tempo até sair por inatividade">Sessão <b id=counter role=timer>05:00</b></span><button type=button id=exit>Sair</button></div><button hidden id=journey data-act="settings"><i data-i="set"></i>Jornada</button></div></header><style>header{position:sticky;top:0;z-index:15}header>div{min-height:68px;height:auto;padding-block:10px}#sessionBar{margin-left:auto;display:flex;gap:10px;align-items:center;font-size:14px;letter-spacing:0}#clockBox{background:#eeeaff;color:#5040b6;border-radius:10px;padding:10px 14px;font-weight:500}#counter,#modalTime{font-variant-numeric:tabular-nums;margin-left:4px}#exit{color:#ac293e;border-color:#efcad0}#exit:hover,#clockBox.urgent{background:#ffedef;color:#ad253a}#idleWarn{top:auto!important;bottom:0;pointer-events:none}#modalTime{float:right;color:#5744d1;font-size:14px}@media(max-width:650px){header>div{gap:8px;font-size:16px}#sessionBar{order:3;width:100%;justify-content:space-between}#journey{margin-left:auto;padding:6px}#clockBox,#exit{padding:7px 12px}}</style>
 <main><p id=idleWarn hidden role=alert style="position:fixed;top:0;left:0;right:0;text-align:center;background:#ffedcf;color:#712606;padding:14px;z-index:20">Sua sessão termina em até um minuto. Interaja com a página para continuar. Alterações não salvas podem ser perdidas.</p><style>
 body{min-height:100vh;background:radial-gradient(ellipse at 80% 5%,#ece9ff,transparent 50%),#f6f7fc}#gate{box-shadow:0 16px 65px #3022580d}#gate label{margin:16px 0}#gate button.primary{padding:13px}#gate input{padding:13px}#gate .link{margin:0}#gate h1{letter-spacing:-.8px}
@@ -13,9 +27,9 @@ body{min-height:100vh;background:radial-gradient(ellipse at 80% 5%,#ece9ff,trans
 <p>O primeiro acesso cria sua conta. Se já usava o portal, escolha a conta Google com o mesmo e-mail.</p><p id=feedback role=status></p><p style="font-size:12px;margin-top:20px">Portal em teste. Use dados fictícios. <a href="mailto:suporte-meubancodehoras@googlegroups.com">Falar com o suporte</a></p></section>
 <div id=privateArea hidden><div id=workspace><b>Empresa</b><select id=companies aria-label="Empresa ativa"></select><button id=addCo>＋ Empresa</button><button id=rename>Renomear</button><span id=sync role=status></span><button id=retry hidden>Tentar salvar</button><span class=push id=who></span></div>
 <section id=setup><h1>Cadastre sua empresa</h1><p>Somente você vê seus registros. Cada empresa tem jornada e saldo próprios.</p><form id=first><label>Nome da empresa<input required maxlength=90 id=firstName placeholder="Nome da empresa"></label><button class=primary>Cadastrar empresa</button></form></section><div id=board hidden>
-<div class="row top"><div><h1>Resumo do período</h1><p id=period></p></div><span id=demo class=tag>Demonstração</span><button class=push data-act="edit">＋ Adicionar dia</button><button class=primary data-act="openImport"><i data-i="up"></i>Importar espelho</button></div>
+<div class="row top"><div><h1>Resumo do período</h1><p id=period></p></div><span id=demo class=tag>Demonstração</span><button class="primary push" data-act="punch"><i data-i="clock"></i>Registrar ponto</button><button data-act="newPeriod">＋ Criar período</button><button data-act="edit">＋ Adicionar dia</button><button data-act="openImport"><i data-i="up"></i>Importar espelho</button></div>
 <section id=sem><div class="row pad"><div><h2>Saldo do semestre</h2><p id=semesterDates></p></div><button class=push data-act="configureClose">Configurar fechamento</button></div><div id=history><h2>Histórico semestral</h2><div id=closedList></div><p>O novo semestre começa em 00:00. Horas a receber são uma estimativa do saldo positivo dos dias importados, antes de pagamentos. Os valores mudam se você editar ou excluir registros.</p></div></section><div class=grid id=cards></div>
-<section><div class="tabbar"><nav id=tabs aria-label="Períodos"></nav><button id=drop>Excluir período</button></div><div class="row pad"><div><h2>Marcações diárias</h2><p id=schedule></p></div><div id=filters class=push><button data-act="all">Todos</button><button data-act="alerts" id=alerts></button></div></div>
+<section><div class="tabbar"><nav id=tabs aria-label="Períodos"></nav><button id=drop>Excluir período</button></div><div class="row pad"><div><h2>Marcações diárias</h2><p id=schedule></p></div><button hidden id=fillSheet data-act="fillSheet">Preencher tabela</button><div id=filters class=push><button data-act="all">Todos</button><button data-act="alerts" id=alerts></button></div></div>
 <div style="overflow:auto"><table><thead><tr><th>Data</th><th>Entrada 1</th><th>Saída 1</th><th>Entrada 2</th><th>Saída 2</th><th>Entrada 3</th><th>Saída 3</th><th>Almoço</th><th>Atraso</th><th>Extra do dia</th><th>Compensado</th><th>Saldo final</th><th></th></tr></thead><tbody id=lines></tbody></table></div>
 <div class="row pad"><small id=balance></small><button class=push data-act="downloadCSV">Exportar CSV</button></div></section>
 <footer><details><summary>Como os saldos são calculados?</summary><p>O atraso soma a entrada tardia e o excesso de almoço. A extra do dia inclui todo o tempo após a saída prevista. A compensação mostra quanto desse tempo cobriu atrasos no mesmo dia. O saldo final é a extra bruta menos os atrasos e as saídas antecipadas. A compensação já está incluída nessa conta. A entrada antecipada e o almoço curto geram crédito somente se habilitados em Jornada. A saída antecipada entra no saldo líquido como débito. Com três pares, escolha o almoço na edição do dia. A outra pausa entra como atraso. Em feriados, todas as horas trabalhadas contam como extras simples. Dias compensados, DSR, abonados e em revisão ficam fora dos saldos. Os cálculos são estimativas conforme a jornada configurada. O filtro de atenção mantém os totais do período.</p></details><p><span id=status></span> Apenas jornadas no mesmo dia.</p></footer></div></div><details style="max-width:680px;margin:20px auto 50px;padding:16px;background:white;border-radius:12px"><summary>Privacidade e segurança · versão de teste</summary><p>Use dados fictícios durante os testes. Não registre CPF, diagnósticos ou justificativas médicas. Os totais são estimativas pessoais.</p><p>O GitHub Pages hospeda o portal. O login com Google usa seu e-mail e perfil básico para identificar sua conta. Não solicitamos acesso a mensagens ou arquivos. O Supabase processa o e-mail para autenticação e armazena empresas, jornadas, batidas, saldos, períodos e observações para você consultar em outros dispositivos. Administradores do banco podem acessar os registros. A separação por conta restringe o acesso dos demais usuários.</p><p>O arquivo original é lido no navegador. Revise as linhas antes de importar. A opção Excluir período remove as linhas da empresa no próximo salvamento, sem apagar a conta ou eventuais cópias de segurança. Guarde os CSVs exportados em local privado.</p><p>A sessão desta aba fecha após 5 minutos sem interação. Use Sair em computadores compartilhados. Não compartilhe sua sessão. O encerramento local não encerra outras sessões.</p></details></main>
@@ -26,7 +40,7 @@ const icon=k=>'<svg viewBox="0 0 24 24"><path d="'+paths[k]+'"/></svg>'
 document.querySelectorAll('[data-i]').forEach(e=>e.outerHTML=icon(e.dataset.i))
 let config=['07:30','17:30',60,false],example=false,focusOnly=false
 let rows=[];const pad=n=>String(n).padStart(2,'0'),mins=s=>Number(s.split(':')[0])*60+Number(s.split(':')[1]),fmt=n=>(n<0?'−':'')+pad(Math.floor(Math.abs(n)/60))+':'+pad(Math.abs(n)%60),date=s=>s.split('-').reverse().join('/'),pos=n=>Math.max(0,n)
-const kinds=['Normal','Feriado','Compensado','DSR','Abonado','Revisar'],labels=['Dia','Entrada 1','Saída 1','Entrada 2','Saída 2','Entrada 3','Saída 3']
+const kinds=['Normal','Feriado','Compensado','DSR','Abonado','Revisar','Férias','Atestado'],labels=['Dia','Entrada 1','Saída 1','Entrada 2','Saída 2','Entrada 3','Saída 3']
 const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 function calc(r){
 let t=r.slice(1).map(mins),worked=t.reduce((n,v,i)=>i%2?n+v-t[i-1]:n,0),idx=r.second?3:1,lunch=t[idx+1]-t[idx]
@@ -47,7 +61,7 @@ assignDay(a,i)})
 $('kind').value=r.kind||0
 labels.forEach((_,j)=>{if(j)$('v'+j).value=r[j]||'';$('n'+j).value=r.notes?.[j]||''})
 $('interval').selectedIndex=r.second?1:0
-function hint(){$('which').hidden=!val(5)&&!val(6);$('hint').textContent=['O terceiro par é opcional. A pausa além do almoço entra como débito.','Sem batidas, o saldo é zero. As horas trabalhadas contam como extras.','Dia neutro nos saldos.','Descanso semanal. Dia neutro nos saldos.','Dia neutro nos saldos.','Fora dos saldos. Após corrigir, altere o tipo para Normal.'][+$('kind').value]}
+function hint(){$('which').hidden=!val(5)&&!val(6);$('hint').textContent=['O terceiro par é opcional. A pausa além do almoço entra como débito.','Sem batidas, o saldo é zero. As horas trabalhadas contam como extras.','Dia neutro nos saldos.','Descanso semanal. Dia neutro nos saldos.','Dia neutro nos saldos.','Fora dos saldos. Após corrigir, altere o tipo para Normal.','Férias com saldo zero.','Atestado com saldo zero. Não inclua informações médicas.'][+$('kind').value]}
 $('kind').onchange=()=>{if(i==null&&+$('kind').value&&val(1)===config[0]&&val(4)===config[1]&&!val(2)&&!val(3))$('v1').value=$('v4').value='';hint()}
 $('v5').oninput=$('v6').oninput=hint;hint()
 if(rows[i])$('remove').onclick=()=>{rows.splice(i,1);$('modal').close();render()}}
@@ -104,7 +118,7 @@ $('lines').innerHTML=rows.map((r,i)=>rowHTML(r,masterIndex(r),data[i])).join('')
 $('balance').textContent='Saídas antecipadas  '+fmt(sum('early'))+'   ·   Saldo líquido  '+(net>0?'+':'')+fmt(net)}
 function masterIndex(r){return rows.indexOf(r)}
 function show(t,h,fn,label='Salvar'){
-$('title').textContent=t;$('fields').innerHTML=h;$('notice').textContent='';$('save').textContent=label
+$('modal').querySelector('[data-act=close]').textContent='Cancelar';$('title').textContent=t;$('fields').innerHTML=h;$('notice').textContent='';$('save').textContent=label
 $('form').onsubmit=e=>{e.preventDefault();try{fn();$('modal').close();filterRows(false)}catch(err){$('notice').textContent=err.message}}
 $('modal').showModal()}
 const input=(t,i,v,type='time')=>'<label>'+t+'<input required type="'+type+'" id="v'+i+'" value="'+esc(v)+'"></label>',val=i=>$('v'+i).value
@@ -117,7 +131,7 @@ if(!d)return
 if(exported)s=s.split(';').slice(0,5).join(';');let times=Array.from(s.slice(d.index+d[0].length).matchAll(/\b(\d{1,2}):(\d\d)(?::\d\d)?\b/g),m=>pad(m[1])+':'+m[2])
 return [d[1]?d[0]:d[6].padStart(4,'20')+'-'+pad(d[5])+'-'+pad(d[4]),...times]}
 function openImport(){
-show('Importar espelho','<p>PDF com texto, XLSX (primeira aba), CSV ou TXT. Cada importação cria uma guia. Confira o período sugerido ou informe as datas. Use uma data e quatro ou seis batidas por linha. Nos espelhos reconhecidos, a leitura separa as batidas dos totais. Nos demais arquivos, remova os totais.</p><div class=dates><label>Início do período<input required type=date id=begin></label><label>Fim do período<input required type=date id=finish></label></div><label>Nome da guia (opcional)<input id=nickname maxlength=40 placeholder="Ex. Novembro 2026"></label><label>Arquivo<input type=file id=file accept=".pdf,.xlsx,.csv,.txt"></label><label>Ou cole e edite as linhas<textarea id=raw placeholder="01/12/2026 08:10 12:00 13:00 17:25"></textarea></label><p id=review></p>',()=>{
+show('Importar espelho','<p>PDF com texto, XLSX (primeira aba), CSV ou TXT. Uma importação pode completar uma guia existente sem repetir datas lançadas. Confira o período sugerido ou informe as datas. Use uma data e quatro ou seis batidas por linha. Nos espelhos reconhecidos, a leitura separa as batidas dos totais. Nos demais arquivos, remova os totais.</p><div class=dates><label>Início do período<input required type=date id=begin></label><label>Fim do período<input required type=date id=finish></label></div><label>Nome da guia (opcional)<input id=nickname maxlength=40 placeholder="Ex. Novembro 2026"></label><label>Arquivo<input type=file id=file accept=".pdf,.xlsx,.csv,.txt"></label><label>Ou cole e edite as linhas<textarea id=raw placeholder="01/12/2026 08:10 12:00 13:00 17:25"></textarea></label><p id=review></p>',()=>{
 let a=preview();if(raw.value.length>1500000||a.length>4000)throw Error('Divida este arquivo em períodos menores.');if(!a.length||a.some(r=>!valid(r))||new Set(a.map(r=>r[0])).size!==a.length)throw Error('Corrija ou remova as linhas sinalizadas antes de importar.')
 importGroup(a)},'Criar guia')
 let raw=$('raw'),review=$('review'),file=$('file')
@@ -179,6 +193,7 @@ active=periods[i]||null;filterRows(false)
 let nav=$('tabs'),el=nav.querySelector('[aria-pressed=true]')
 if(el)nav.scrollLeft=el.offsetLeft-(nav.clientWidth-el.offsetWidth)/2}
 function drawTabs(){
+$('fillSheet').hidden=!active
 periods.sort((a,b)=>a.start.localeCompare(b.start))
 $('tabs').innerHTML=[null,...periods].map((p,i)=>'<button aria-pressed="'+(active===p)+'" data-act="choose" data-i="'+(i-1)+'">'+(p?(p.name?esc(p.name)+'<small>'+range(p)+'</small>':range(p)):'Resumo geral')+'</button>').join('')
 document.querySelector('h1').textContent=active?'Resumo do período':'Resumo geral'
@@ -200,11 +215,103 @@ $('impact').textContent=p?'Serão excluídos '+rows.filter(r=>contains(p,r[0])).
 selector.onchange()
 }
 saveCloud();$('status').textContent='O CSV exporta a guia selecionada.'}
+function newPeriod(){
+ show('Criar período','<p>Escolha as datas para preencher a tabela sem arquivo. Dias vazios não alteram o saldo.</p><div class=dates><label>Início<input type=date required id=begin></label><label>Fim<input type=date required id=finish></label></div><label>Nome da guia (opcional)<input maxlength=40 id=nickname></label>',()=>{
+  if((Date.parse($('finish').value)-Date.parse($('begin').value))/86400000>365)throw Error('Escolha até 366 dias.')
+  importGroup([])
+  queueMicrotask(()=>openSheet(active.start))
+ },'Criar e preencher')
+ $('begin').value=$('finish').value=today()
+}
+function punch(){
+ const day=today(),existing=rows.find(r=>r[0]===day),r=existing||[day],n=r.length
+ const blocked=n>6||r.kind&&r.kind!==5
+ const action=['','Registrar entrada','Registrar saída 1','Registrar retorno','Registrar saída 2','Registrar entrada 3','Registrar saída 3'][n]
+ show('Registrar ponto','<p>'+date(day)+' · Horário local do dispositivo</p><div class=punch>'+labels.slice(1).map((s,i)=>'<div>'+s+' <b>'+(r[i+1]||'—')+'</b></div>').join('')+'</div>'+(blocked?'<p>Confira o tipo do dia e os horários em Editar dia.</p>':'<p>O horário será registrado ao confirmar. Batidas incompletas ficam em revisão.</p><label>Observação (opcional)<input id=punchNote maxlength=200></label>'),()=>{
+  if(blocked)return
+  const now=new Date(),time=pad(now.getHours())+':'+pad(now.getMinutes())
+  if(day!==today())throw Error('A data mudou. Abra o registro novamente.')
+  if(n>1&&time<=r.at(-1))throw Error('O horário deve ser posterior à última batida.')
+  const notes=labels.map((_,i)=>r.notes?.[i]||'')
+  notes[n]=$('punchNote').value.trim()||notes[n]
+  const a=Object.assign([...r,time],{notes,second:!!r.second,kind:n===4||n===6?0:5})
+  if(!valid(a))throw Error('Confira os horários.')
+  active=periods.find(p=>contains(p,day))||null
+  assignDay(a,existing?rows.indexOf(existing):undefined)
+  active=periods.find(p=>contains(p,day))
+ },blocked?'Fechar':action)
+}
+function openSheet(start){
+ const p=active
+ if(!p)return
+ const first=start||p.start,dates=[]
+ for(let d=first;d<=p.end&&dates.length<366;d=nextDate(d)){dates.push(d);if(d===p.end)break}
+ const item=d=>rows.find(r=>r[0]===d)
+ const balance=r=>!r?'—':r.kind===5?'Revisar':(calc(r).net>0?'+':'')+fmt(calc(r).net)
+ const line=d=>{
+  const r=item(d)
+  return '<tr><th>'+date(d)+'<small> '+['dom','seg','ter','qua','qui','sex','sáb'][new Date(d).getUTCDay()]+'</small></th>'+labels.slice(1).map((t,i)=>'<td><input aria-label="'+t+' '+date(d)+'" inputmode=numeric maxlength=5 placeholder="--:--" value="'+(r?.[i+1]||'')+'"></td>').join('')+'<td><select aria-label="Tipo '+date(d)+'">'+kinds.map((k,i)=>'<option '+(i===r?.kind?'selected':'')+'>'+k+'</option>').join('')+'</select></td><td><input aria-label="Observação '+date(d)+'" placeholder="Observação" value="'+esc(r?.notes?.[0])+'"></td><td>'+balance(r)+'</td></tr>'
+ }
+ show('Preencher período','<p>'+range(p)+' · Digite 0730 ou 07:30 e avance com Tab ou Enter. Cada alteração válida é salva ao sair da célula. Dias incompletos ficam em revisão. Férias e atestados têm saldo zero.</p><div class=sheetWrap><table id=sheet><thead><tr>'+['Data',...labels.slice(1),'Tipo','Observação','Saldo'].map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+dates.map(line).join('')+'</tbody></table></div><p id=sheetStatus role=status></p>',()=>{
+  if($('sheet').querySelector('[aria-invalid=true]'))throw Error('Corrija as células destacadas ou descarte as edições inválidas.')
+  if(dates.at(-1)<p.end)queueMicrotask(()=>openSheet(nextDate(dates.at(-1))))
+ },dates.at(-1)<p.end?'Próximos dias':'Concluir')
+ const grid=$('sheet'),fields=[...grid.querySelectorAll('input,select')]
+ const status=()=>$('sheetStatus').textContent=$('sync').textContent
+ const observer=new MutationObserver(status)
+ observer.observe($('sync'),{childList:true,subtree:true,characterData:true});status()
+ $('modal').addEventListener('close',()=>observer.disconnect(),{once:true})
+ $('modal').querySelector('[data-act=close]').textContent='Fechar'
+ grid.onkeydown=e=>{
+  if(e.key==='Enter'){
+   e.preventDefault()
+   const next=fields[fields.indexOf(e.target)+(e.shiftKey?-1:1)]||$('save')
+   next.focus()
+  }
+ }
+ grid.onchange=e=>{
+  const tr=e.target.closest('tr'),d=dates[tr.rowIndex-1],old=item(d),inputs=[...tr.querySelectorAll('input')],select=tr.querySelector('select')
+  const a=[d],notes=labels.map((_,i)=>old?.notes?.[i]||'')
+  notes[0]=inputs.pop().value
+  tr.querySelectorAll('[aria-invalid]').forEach(el=>el.removeAttribute('aria-invalid'))
+  $('notice').textContent=''
+  function invalid(el,msg){el.setAttribute('aria-invalid','true');$('notice').textContent=date(d)+' · '+msg;tr.lastElementChild.textContent='Não salvo'}
+  for(const [i,el] of inputs.entries()){
+   let v=el.value.trim().replace(/^(\d{1,2})(\d{2})$/,'$1:$2').replace(/^(\d):/,'0$1:')
+   if(!v)continue
+   if(i+1!==a.length||!/^([01]\d|2[0-3]):[0-5]\d$/.test(v)||i&&v<=a.at(-1))return invalid(el,'Preencha na ordem, sem lacunas, usando HH:MM.')
+   el.value=v;a.push(v)
+  }
+  let kind=select.selectedIndex
+  const complete=a.length===5||a.length===7
+  if(e.target!==select&&inputs.includes(e.target)&&kind===5&&complete)kind=0
+  if(!kind&&!complete&&(a.length>1||notes.some(Boolean)))kind=5
+  Object.assign(a,{kind,notes,second:!!old?.second})
+  if(!kind&&a.length===1){if(old)rows.splice(rows.indexOf(old),1)}
+  else{
+   if(!valid(a))return invalid(select,'Confira os pares de horários ou escolha Revisar.')
+   assignDay(a,old?rows.indexOf(old):undefined)
+  }
+  select.selectedIndex=kind
+  tr.lastElementChild.textContent=balance(item(d))
+  render()
+ }
+}
 function importGroup(a){
 let p={start:$('begin').value,end:$('finish').value,name:$('nickname').value.trim()}
 if(p.start>p.end)throw Error('A data final deve ser igual ou posterior à inicial.')
 if(a.some(r=>!contains(p,r[0])))throw Error('Há registros fora do período informado. Confira as datas.')
 let conflict=!example&&periods.find(v=>p.start<=v.end&&p.end>=v.start)
+if(conflict){
+ const overlap=periods.filter(v=>p.start<=v.end&&p.end>=v.start)
+ const duplicate=a.find(r=>rows.some(v=>v[0]===r[0]))
+ if(duplicate)throw Error('Já existe um lançamento em '+date(duplicate[0])+'. Remova as linhas repetidas da importação. Nenhum registro foi substituído.')
+ if(a.length&&contains(conflict,p.start)&&contains(conflict,p.end)){active=conflict;rows.push(...a);return}
+ if(overlap.some(v=>v.start!==p.start||v.end!==p.end)&&overlap.every(v=>v.start===v.end&&!v.name&&contains(p,v.start))){
+  periods=periods.filter(v=>!overlap.includes(v))
+  periods.push(p);active=p;rows.push(...a);return
+ }
+}
 if(conflict)throw Error('Já existe uma guia entre '+range(conflict)+'. Ajuste o período para evitar duplicidade.')
 if(example){periods=[];rows=[];example=false}
 periods.push(p);active=p;rows.push(...a)}
@@ -261,6 +368,9 @@ document.addEventListener('click',e=>{
 const b=e.target.closest('button[data-act]');if(!b)return
 const i=Number(b.dataset.i)
 switch(b.dataset.act){
+case 'newPeriod':newPeriod();break
+case 'punch':punch();break
+case 'fillSheet':openSheet();break
 case 'settings':settings();break
 case 'edit':edit(Number.isInteger(i)?i:undefined);break
 case 'choose':choose(i);break
