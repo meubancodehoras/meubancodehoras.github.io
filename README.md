@@ -4,12 +4,12 @@
 
 O Meu Banco de Horas ajuda você a conferir seu espelho de ponto. Ele mostra em quais dias houve atraso, quanto tempo você compensou e qual saldo ficou no fim do dia, do período e do semestre. Se você trabalha em mais de uma empresa, pode acompanhar cada jornada separadamente na mesma conta.
 
-**O portal está em teste.** O envio de links de acesso está limitado aos endereços autorizados pelo serviço de e-mail do Supabase. Use dados fictícios nesta fase. Os cálculos são estimativas para conferência pessoal. Para confirmar pagamentos ou descontos, consulte o espelho oficial e as regras da empresa.
+**O portal está em teste.** O acesso é exclusivo pelo Google. Use dados fictícios nesta fase. Os cálculos são estimativas para conferência pessoal. Para confirmar pagamentos ou descontos, consulte o espelho oficial e as regras da empresa.
 
 ## Como começar
 
-1. Clique em **Criar conta** no primeiro acesso. Se já tiver conta, informe seu e-mail e clique em **Enviar link de acesso**.
-2. Abra a mensagem do Supabase. Confirme o cadastro ou clique em **Sign in** para entrar diretamente. O link é de uso único. Não o compartilhe.
+1. Clique em **Entrar com Google** e selecione sua conta. O cadastro acontece no primeiro acesso.
+2. Se já usava o portal, escolha o mesmo e-mail para acessar seus registros. O portal usa o perfil básico e o e-mail, sem acesso a mensagens do Gmail ou ao Google Drive.
 3. Cadastre a empresa. Em **Jornada**, defina a entrada, a saída e a duração do almoço. Você pode almoçar em horários diferentes a cada dia.
 4. Clique em **Importar espelho**. Confira as datas, dê um nome à guia se quiser e revise as marcações antes de salvar. Também é possível adicionar dias manualmente.
 5. Selecione a guia do período e use **Atenção** para encontrar pendências. Clique no lápis para corrigir horários, identificar feriados ou registrar uma observação.
@@ -56,3 +56,7 @@ O navegador lê o arquivo original. Ao salvar, o portal envia ao Supabase os dad
 Evite informações médicas, CPF ou outros dados sensíveis nas observações. Guarde os arquivos exportados em local privado e nunca envie espelhos, credenciais ou links de acesso para o repositório público.
 
 O contador no topo mostra quanto falta para a sessão desta aba encerrar por inatividade. Interagir com a página reinicia os cinco minutos. Em computador compartilhado, clique em **Sair** antes de se afastar. Mudanças ainda não salvas podem ser perdidas.
+
+## Suporte
+
+[Escreva para o suporte](mailto:suporte-meubancodehoras@googlegroups.com). Evite dados pessoais e anexos.
